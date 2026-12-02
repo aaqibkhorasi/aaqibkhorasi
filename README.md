@@ -15,7 +15,6 @@ Backend engineer with 8+ years in Python and .NET, now focused on AWS serverless
 - 📚 Preparing for the AWS Certified Generative AI Developer - Professional exam
 - 🏅 AWS Certified AI Practitioner · AWS Certified Cloud Practitioner
 - 🎓 BSc Computing Science, Simon Fraser University
-- 💼 Open to senior remote backend and AI engineering roles
 
 ## Tech Stack
 
