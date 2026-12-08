@@ -2,7 +2,7 @@
 
 # Hi, I'm Aaqib Khorasi
 
-**Senior Software Engineer III at Renaissance Learning · Houston, TX**
+**Software Engineer III at Renaissance Learning · Houston, TX**
 
 Backend engineer with 8+ years in Python and .NET, now focused on AWS serverless and AI agents.
 
