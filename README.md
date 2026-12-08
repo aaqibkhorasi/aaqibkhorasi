@@ -56,17 +56,6 @@ Backend engineer with 8+ years in Python and .NET, now focused on AWS serverless
 | [Production-Grade-RAG](https://github.com/aaqibkhorasi/Production-Grade-RAG) | RAG over SBA lending regulations with hybrid retrieval, cross-encoder reranking, citation enforcement, and a CI-gated evaluation suite. Built with FastAPI, LangGraph, ChromaDB, and Bedrock. |
 | [multi-agent-customer-support](https://github.com/aaqibkhorasi/multi-agent-customer-support) | Multi-agent support system on Bedrock AgentCore and Strands Agents. Specialist agents talk over A2A, with Lambda tools behind an AgentCore MCP Gateway. Deployed with Terraform. |
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aaqibkhorasi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaqibkhorasi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=aaqibkhorasi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aaqibkhorasi)
